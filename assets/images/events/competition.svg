@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#4c0519"/>
+      <stop offset="100%" stop-color="#be123c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Trophy & Wreath -->
+  <g fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Trophy Cup -->
+    <path d="M350 140 H450 V180 C450 215 425 240 400 240 C375 240 350 215 350 180 Z" fill="#fbbf24" fill-opacity="0.2"/>
+    <!-- Trophy Handles -->
+    <path d="M350 155 H325 C315 155 315 195 350 195"/>
+    <path d="M450 155 H475 C485 155 485 195 450 195"/>
+    <!-- Trophy Stem & Base -->
+    <path d="M400 240 V265"/>
+    <path d="M360 265 H440 V280 H360 Z" fill="#fbbf24" fill-opacity="0.3"/>
+  </g>
+  <!-- Star -->
+  <polygon points="400,165 405,180 420,180 408,190 412,205 400,195 388,205 392,190 380,180 395,180" fill="#fbbf24"/>
+  <!-- Text Label -->
+  <text x="400" y="340" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1">CAMPUS COMPETITION</text>
+  <text x="400" y="375" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700" fill="#f43f5e" text-anchor="middle" letter-spacing="3">CHALLENGE &amp; BATTLE ARENA</text>
+</svg>

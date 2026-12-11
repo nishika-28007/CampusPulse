@@ -1,0 +1,412 @@
+/* =======================================================
+   Theme: CampusPulse "Dark Blue & Cyan Premium Luxe"
+   Palette: Midnight Black (#060911), Deep Navy (#0b1120),
+            Electric Cyan (#00d2ff), Royal Indigo (#6366f1),
+            Vibrant Purple (#a855f7)
+   ======================================================= */
+
+:root {
+    --bg-main: #060911;
+    --bg-sidebar: #070b16;
+    --bg-card: #0b1120;
+    --bg-card-hover: #10192e;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --border-cyan: rgba(0, 210, 255, 0.35);
+    --border-indigo: rgba(99, 102, 241, 0.35);
+    --border-purple: rgba(168, 85, 247, 0.35);
+    --accent-cyan: #00d2ff;
+    --accent-indigo: #6366f1;
+    --accent-blue: #3b82f6;
+    --accent-purple: #a855f7;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --text-cyan: #67e8f9;
+}
+
+body {
+    background-color: var(--bg-main);
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(14, 165, 233, 0.12) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(99, 102, 241, 0.14) 0px, transparent 50%),
+        radial-gradient(at 50% 100%, rgba(11, 17, 32, 0.95) 0px, transparent 50%);
+    color: #f1f5f9;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Sidebar Custom Styling */
+.sidebar-luxe {
+    background: #070b16;
+    border-right: 1px solid var(--border-subtle);
+}
+
+/* Nav Item States */
+.nav-item-active {
+    background: linear-gradient(90deg, rgba(0, 210, 255, 0.14) 0%, rgba(99, 102, 241, 0.12) 100%);
+    border: 1px solid rgba(0, 210, 255, 0.35);
+    color: #ffffff;
+    box-shadow: 0 0 20px -3px rgba(0, 210, 255, 0.2);
+}
+
+.nav-item-inactive {
+    color: #94a3b8;
+    border: 1px solid transparent;
+}
+.nav-item-inactive:hover {
+    background: rgba(255, 255, 255, 0.04);
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.08);
+    transform: translateX(3px);
+}
+
+/* Glassmorphism Cards */
+.luxe-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 1.25rem;
+    box-shadow: 0 12px 35px -10px rgba(0, 0, 0, 0.6);
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.luxe-card:hover {
+    border-color: var(--border-cyan);
+    box-shadow: 0 18px 45px -10px rgba(0, 0, 0, 0.75), 0 0 25px -5px rgba(0, 210, 255, 0.2);
+    transform: translateY(-3px);
+}
+
+/* Glass Card Generic */
+.glass-card {
+    background: rgba(11, 17, 32, 0.85);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--border-subtle);
+    border-radius: 1.25rem;
+    box-shadow: 0 12px 35px -10px rgba(0, 0, 0, 0.6);
+}
+
+/* Welcome Status Banner */
+.welcome-banner {
+    background: linear-gradient(135deg, #0a1122 0%, #0f1a35 50%, #0a0f1e 100%);
+    border: 1px solid rgba(0, 210, 255, 0.25);
+    box-shadow: 0 20px 45px -12px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    border-radius: 1.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.welcome-banner::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(0, 210, 255, 0.12) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+/* Pill Badges */
+.pill-badge {
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #cbd5e1;
+    border-radius: 0.75rem;
+    padding: 0.45rem 0.9rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.pill-badge:hover {
+    border-color: rgba(0, 210, 255, 0.4);
+    background: rgba(15, 23, 42, 0.95);
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+/* Action Buttons */
+.btn-cyan-gradient {
+    background: linear-gradient(135deg, #00d2ff 0%, #0284c7 100%);
+    color: #020617;
+    font-weight: 800;
+    box-shadow: 0 4px 20px rgba(0, 210, 255, 0.35);
+    border-radius: 0.875rem;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-cyan-gradient:hover {
+    box-shadow: 0 6px 28px rgba(0, 210, 255, 0.55);
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+}
+
+.btn-indigo-gradient {
+    background: linear-gradient(135deg, #4338ca 0%, #6366f1 100%);
+    color: #ffffff;
+    font-weight: 700;
+    box-shadow: 0 4px 18px rgba(99, 102, 241, 0.35);
+    border-radius: 0.875rem;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-indigo-gradient:hover {
+    box-shadow: 0 6px 25px rgba(99, 102, 241, 0.55);
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+}
+
+.btn-purple-gradient {
+    background: linear-gradient(135deg, #7c3aed 0%, #9333ea 50%, #c026d3 100%);
+    color: #ffffff;
+    font-weight: 700;
+    box-shadow: 0 4px 18px rgba(168, 85, 247, 0.35);
+    border-radius: 0.875rem;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-purple-gradient:hover {
+    box-shadow: 0 6px 25px rgba(168, 85, 247, 0.55);
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+}
+
+.btn-pass-issued {
+    background: linear-gradient(135deg, #7c3aed 0%, #9333ea 50%, #c026d3 100%);
+    color: #ffffff;
+    font-weight: 700;
+    box-shadow: 0 4px 18px rgba(168, 85, 247, 0.4);
+    border-radius: 0.875rem;
+    transition: all 0.2s ease;
+}
+.btn-pass-issued:hover {
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+}
+
+.btn-luminous {
+    background: linear-gradient(135deg, #0ea5e9 0%, #6366f1 100%);
+    color: #ffffff;
+    font-weight: 700;
+    box-shadow: 0 4px 18px rgba(14, 165, 233, 0.35);
+    border-radius: 0.875rem;
+    transition: all 0.2s ease;
+}
+.btn-luminous:hover {
+    box-shadow: 0 6px 25px rgba(14, 165, 233, 0.55);
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+}
+
+/* Tag Chips */
+.tag-gold {
+    background: rgba(245, 158, 11, 0.18);
+    border: 1px solid rgba(245, 158, 11, 0.45);
+    color: #fbbf24;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+}
+
+.tag-rose {
+    background: rgba(244, 63, 94, 0.18);
+    border: 1px solid rgba(244, 63, 94, 0.45);
+    color: #fda4af;
+    font-weight: 800;
+}
+
+.tag-cyan {
+    background: rgba(0, 210, 255, 0.15);
+    border: 1px solid rgba(0, 210, 255, 0.4);
+    color: #67e8f9;
+    font-weight: 800;
+}
+
+.tag-purple {
+    background: rgba(168, 85, 247, 0.18);
+    border: 1px solid rgba(168, 85, 247, 0.45);
+    color: #d8b4fe;
+    font-weight: 800;
+}
+
+/* Venue Blueprint Grid Card */
+.venue-blueprint-card {
+    background: #090f1d;
+    background-image: 
+        radial-gradient(rgba(0, 210, 255, 0.12) 1px, transparent 1px);
+    background-size: 18px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 1.25rem;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.venue-blueprint-card:hover {
+    border-color: rgba(0, 210, 255, 0.45);
+    box-shadow: 0 14px 35px -5px rgba(0, 0, 0, 0.7), 0 0 25px -4px rgba(0, 210, 255, 0.2);
+    transform: translateY(-3px);
+}
+
+/* Explore Guide Action Card */
+.explore-guide-card {
+    background: linear-gradient(135deg, #0c1427 0%, #111d38 100%);
+    border: 1px solid rgba(0, 210, 255, 0.3);
+    border-radius: 1.25rem;
+    box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.5);
+    transition: all 0.25s ease;
+}
+
+.explore-guide-card:hover {
+    border-color: rgba(0, 210, 255, 0.55);
+    box-shadow: 0 15px 35px -5px rgba(0, 210, 255, 0.25);
+    transform: translateY(-3px);
+}
+
+/* Animations */
+@keyframes wave-hand {
+    0%, 100% { transform: rotate(0deg); }
+    20%, 60% { transform: rotate(14deg); }
+    40%, 80% { transform: rotate(-14deg); }
+}
+
+.animate-wave {
+    display: inline-block;
+    animation: wave-hand 2.2s infinite ease-in-out;
+    transform-origin: 70% 70%;
+}
+
+/* Notification Dropdown */
+.notification-dropdown {
+    background: #0b1120;
+    border: 1px solid rgba(0, 210, 255, 0.25);
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.85), 0 0 25px -5px rgba(0, 210, 255, 0.15);
+    border-radius: 1.25rem;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #060911;
+}
+::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #0284c7;
+}
+
+/* =======================================================
+   CAMPUSPULSE GLOBAL HIGH-CONTRAST READABILITY & ACCESSIBILITY SYSTEM
+   Engineered for Faculty & Reviewer Presentation Standards
+   ======================================================= */
+
+/* 1. Global Typography & Headings Readability */
+body {
+    color: #f1f5f9;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #ffffff !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+}
+
+/* Ensure paragraph and label text is never dim or low-opacity */
+p {
+    color: #e2e8f0;
+    line-height: 1.65;
+}
+
+/* Contrast Boost Overrides for Tailwind muted classes */
+.text-slate-400 {
+    color: #cbd5e1 !important; /* Boosts contrast from 7.7:1 to 13.3:1 (WCAG AAA) */
+}
+.text-slate-500 {
+    color: #a8b8cd !important;
+}
+.text-slate-600 {
+    color: #cbd5e1 !important;
+}
+.text-gray-400 {
+    color: #cbd5e1 !important;
+}
+.text-gray-500 {
+    color: #a8b8cd !important;
+}
+
+/* Ensure micro-text is never unreadable */
+.text-\[10px\], .text-\[11px\] {
+    font-size: 0.75rem !important; /* Min 12px */
+    font-weight: 700 !important;
+    letter-spacing: 0.03em;
+}
+
+/* Form inputs & dropdowns: high readability & clear focus */
+input::placeholder, textarea::placeholder {
+    color: #94a3b8 !important;
+    opacity: 1 !important;
+}
+select option {
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+/* 2. Universal Animation & Hover Interaction System */
+@keyframes cpFadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: cpFadeInUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Smooth Interactive Card Hovers */
+.luxe-card, .ops-card, .club-card, .welcome-banner {
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+/* Universal Button Interactions */
+button, a.ops-btn-action, a.btn-cyan-gradient, a.btn-indigo-gradient, a.btn-purple-gradient {
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+button:active, a:active {
+    transform: scale(0.98);
+}
+
+/* 3. Student Panel Readability Specifics */
+.luxe-card p, .welcome-banner p, .glass-card p {
+    color: #e2e8f0 !important;
+    font-weight: 500 !important;
+}
+
+.pill-badge {
+    background: rgba(11, 22, 44, 0.9) !important;
+    border: 1px solid rgba(0, 210, 255, 0.35) !important;
+    color: #f1f5f9 !important;
+    font-size: 0.78rem !important;
+    font-weight: 700 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4) !important;
+}
+.pill-badge strong {
+    color: #ffffff !important;
+    font-weight: 900 !important;
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *, ::before, ::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

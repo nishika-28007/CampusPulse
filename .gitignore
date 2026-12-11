@@ -1,0 +1,44 @@
+# Database credentials and private configuration
+config/db.php
+config/*.local.php
+
+# Environment variables
+.env
+.env.*
+*.env
+
+# API keys, tokens, cookies, and session artifacts
+*.key
+*.pem
+*.token
+cookie.txt
+*cookie*.txt
+sess_*
+
+# SQL database dumps and backups (keep clean schema.sql)
+campus_events_db.sql
+backup_*.sql
+*.dump.sql
+*.sql.gz
+*.sql.bak
+
+# Backup files and backup folders
+*.bak
+*.bak_*
+*.orig
+backups/
+backup/
+
+# Scratch, temporary files, and logs
+scratch/
+*.log
+*.tmp
+*.temp
+*.cache
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Runtime uploads and user-submitted media
+uploads/
+assets/images/lost_found/lf_*

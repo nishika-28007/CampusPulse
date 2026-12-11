@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#581c87"/>
+      <stop offset="100%" stop-color="#be185d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Musical notes & drama masks -->
+  <g fill="#f472b6" opacity="0.8">
+    <circle cx="370" cy="200" r="14"/>
+    <circle cx="430" cy="180" r="14"/>
+  </g>
+  <g stroke="#f472b6" stroke-width="4" fill="none">
+    <path d="M384 200 V140 H444 V180"/>
+    <path d="M384 155 H444"/>
+  </g>
+  <!-- Text Label -->
+  <text x="400" y="340" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1">CULTURAL &amp; ARTS FEST</text>
+  <text x="400" y="375" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700" fill="#f472b6" text-anchor="middle" letter-spacing="3">MUSIC, DANCE &amp; EXPRESSION</text>
+</svg>

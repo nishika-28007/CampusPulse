@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b16"/>
+      <stop offset="50%" stop-color="#0c1224"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Graduation cap icon -->
+  <g fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="400,140 480,180 400,220 320,180" fill="#38bdf8" fill-opacity="0.2"/>
+    <path d="M350 200 V230 C350 250 450 250 450 230 V200"/>
+    <line x1="480" y1="180" x2="480" y2="230"/>
+    <circle cx="480" cy="235" r="4" fill="#38bdf8"/>
+  </g>
+  <!-- Text Label -->
+  <text x="400" y="340" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1">CAMPUS EVENT</text>
+  <text x="400" y="375" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle" letter-spacing="3">CAMPUSPULSE ACTIVITIES</text>
+</svg>
